@@ -1,0 +1,6 @@
+use_case,team,frequency_per_week,minutes_each,hours_per_week,error_impact_1to5,data_sensitivity_1to5,effort_to_try_1to5,value_score,risk_score,priority,notes
+"EXAMPLE: Draft routine tenant notices from a template",Site managers,10,15,2.5,2,2,1,=E2*(6-H2),=F2+G2,=IF(AND(I2>=8,J2<=5),"Pilot first",IF(J2>=8,"Needs controls first","Later")),"Illustrative row. Replace with your own."
+"EXAMPLE: Summarize long tenant email threads before a call",Site managers,8,10,1.3,2,3,1,=E3*(6-H3),=F3+G3,=IF(AND(I3>=8,J3<=5),"Pilot first",IF(J3>=8,"Needs controls first","Later")),"Illustrative row."
+"EXAMPLE: First draft of a monthly owner report narrative",Operations,1,120,2,3,3,2,=E4*(6-H4),=F4+G4,=IF(AND(I4>=8,J4<=5),"Pilot first",IF(J4>=8,"Needs controls first","Later")),"Illustrative row."
+"EXAMPLE: Classify incoming maintenance requests",Maintenance coordinator,40,3,2,4,3,3,=E5*(6-H5),=F5+G5,=IF(AND(I5>=8,J5<=5),"Pilot first",IF(J5>=8,"Needs controls first","Later")),"Illustrative row. High error impact: a missed emergency. Needs a safety rule layer."
+"EXAMPLE: Meeting recaps in Teams",Everyone,6,10,1,1,2,1,=E6*(6-H6),=F6+G6,=IF(AND(I6>=8,J6<=5),"Pilot first",IF(J6>=8,"Needs controls first","Later")),"Illustrative row. Quick win for building habits."
